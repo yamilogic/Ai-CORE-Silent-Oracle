@@ -1,5 +1,7 @@
 import numpy as np
 
+import utils.transport
+import utils.session
 def airl_reward_extraction(state, next_state, discriminator_logits):
     # AIRL: Disentangled Reward Extraction.
     # Reward = log(D) - log(1-D)
